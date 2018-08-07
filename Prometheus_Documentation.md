@@ -119,6 +119,8 @@ and also added videos and links to help expand your knowledge base.
 
 # Architecture
 
+![](attachments/806428358/806428341.png)
+
 <a id="PrometheusDocumentation-external-"></a>
 
 <a id="PrometheusDocumentation-external-DataModel"></a>
