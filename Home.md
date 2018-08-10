@@ -112,7 +112,7 @@ outlined in this document and gauges the maturity level of a
 microService design and intended implementation. Validation may involve
 code analysis. The AT&T roadmap owner should facilitate this process.
 
-### 1.3 Should be composed from separate, independent operations that provide the functionality needed to perform all capabilities related to a <span class="underline">[bounded context](DDD_-_Identify_the_Bounded_Contexts.md)</span>.
+### 1.3 Should be composed from separate, independent operations that provide the functionality needed to perform all capabilities related to a <span class="underline">[bounded context](DDD_-_Identify_the_Bounded_Contexts)</span>.
 
 ### 1.4 Should support all operations (e.g. CRUD++) for the entities it owns.
 
